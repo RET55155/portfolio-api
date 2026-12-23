@@ -105,3 +105,5 @@ The project is divided into parts: setup, model, controller, middleware, routes 
 ## Reflection
 
 In my first assignment the HTML was inside a JS file and I got lost in it. This project was easier to read, because there is no HTML and every file has one job. Before this I mixed up `req` and `res`, I even wrote `req.send` once. Now I remember it like this: `req` is what came to the server, `res` is what I send back. I still need more practice writing routes without looking at examples.
+
+Be fun!
