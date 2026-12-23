@@ -2,19 +2,19 @@
 let profiles = [
   {
     id: 1,
-    name: 'Aliya Sadykova',
-    email: 'aliya@example.com',
-    title: 'Frontend Developer',
-    bio: 'I like building.',
-    skills: ['HTML', 'CSS', 'JavaScript'],
+    name: 'Yerketay Zhanserik',
+    email: 'yerketay@example.com',
+    title: 'Software Engineering Student',
+    bio: 'I started with frontend and now I am learning Express.',
+    skills: ['HTML', 'CSS', 'JavaScript', 'Express'],
   },
   {
     id: 2,
-    name: 'Timur Akhmetov',
-    email: 'timur@example.com',
-    title: 'Backend Developer',
-    bio: 'I work with Node.js',
-    skills: ['Node.js', 'Express'],
+    name: 'Sanzhar Bolatuly',
+    email: 'sanzhar@example.com',
+    title: 'Drone Software Developer',
+    bio: 'I write programs for drones that check wind turbines in the steppe.',
+    skills: ['Python', 'C++', 'Computer Vision'],
   },
 ];
 
