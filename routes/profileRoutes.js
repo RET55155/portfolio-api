@@ -11,3 +11,4 @@ router.put('/:id', validateProfile, controller.updateProfile);
 router.delete('/:id', controller.deleteProfile);
 
 module.exports = router;
+
